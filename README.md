@@ -163,3 +163,19 @@ CREATE TABLE employee_projects (
 ```
 
 Полный SQL скрипт: [schema.sql](schema.sql)
+
+### Развёртывание и результат
+
+PostgreSQL 15 развёрнут в Docker-контейнере:
+
+```bash
+docker run -d --name pg-hw -e POSTGRES_PASSWORD=netology -e POSTGRES_DB=netology_db -p 5432:5432 postgres:15-alpine
+```
+
+Скрипт выполнен — все 7 таблиц созданы, связи (FK) установлены:
+
+![PostgreSQL результат](img/pg_screenshot.png)
+
+### Диаграмма
+
+![Схема БД](img/db_schema.png)
